@@ -1,0 +1,32 @@
+{
+  "name": "kiiro-theme",
+  "displayName": "Kiiro Theme",
+  "description": "Kiiro's Theme",
+  "version": "0.0.3",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiiroOvO/kiiro-theme"
+  },
+  "publisher": "kiiroOvO",
+  "engines": {
+    "vscode": "^1.64.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "kiiro",
+    "dark"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kiiro Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kiiro-dark-color-theme.json"
+      }
+    ]
+  }
+}
